@@ -1,6 +1,6 @@
-<h1 align="center">Hi 👋, I'm Rizwaannn</h1>
-<h3 align="center">Bachelors in Computer Applications</h3>
-<img align=“right” alt=“coding” width=“400” src=“https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif”>
+<h2 align="center">Hi 👋, I'm Rizwaannn</h2>
+<h4 align="center">Bachelors in Computer Applications</h4>
+<img align=“right” width=“400” src=“https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif”>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rizwanfayaz&label=Profile%20views&color=0e75b6&style=flat" alt="rizwanfayaz" /> </p>
 
