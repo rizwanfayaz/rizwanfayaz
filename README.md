@@ -1,6 +1,6 @@
 <h2 align="center">Hi 👋, I'm Rizwaannn</h2>
 <h4 align="center">Bachelors in Computer Applications</h4>
-<img align="right" width="400" alt="unable to load image" src="./image.gif"/>
+<img align="right" width="600" alt="unable to load image" src="./image.gif"/>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rizwanfayaz&label=Profile%20views&color=0e75b6&style=flat" alt="rizwanfayaz" /> </p>
 
