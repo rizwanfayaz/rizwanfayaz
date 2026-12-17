@@ -1,4 +1,3 @@
-<h2 align="center">Hi 👋, I'm Rizwaannn</h2>
 <h4 align="center">Bachelors in Computer Applications</h4>
 
 <img align="right" height="500" width="450" alt="unable to load image" src="./image.gif"/>
